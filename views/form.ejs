@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Patient</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #050816;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        form {
+            width: 400px;
+            background: #111827;
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid #00aaff;
+            box-shadow: 0 0 25px rgba(0, 170, 255, 0.4);
+        }
+
+
+        h1 {
+            text-align: center;
+            color: #00aaff;
+            margin-bottom: 25px;
+        }
+
+
+        input {
+            width: 100%;
+            padding: 14px;
+            margin: 12px 0;
+            background: #050816;
+            color: white;
+            border: 1px solid #00aaff;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+        }
+
+
+        input::placeholder {
+            color: #aaa;
+        }
+
+
+        input:focus {
+            box-shadow: 0 0 10px #00aaff;
+        }
+
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 20px;
+            background: #0066ff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+
+        button:hover {
+            background: #0044aa;
+            transform: scale(1.03);
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <form action="/createdata" method="POST">
+
+        <h1>Add Patient</h1>
+
+        <input type="text" name="name" placeholder="Enter Name">
+
+
+        <input type="number" name="age" placeholder="Enter Age">
+
+
+        <input type="text" name="email" placeholder="Enter Email">
+
+
+        <button type="submit">
+            Add Patient
+        </button>
+
+    </form>
+
+
+</body>
+
+</html>
